@@ -1,0 +1,130 @@
+{
+  "tokens": [
+    {
+      "form": "青湾",
+      "site": "east",
+      "phones": [
+        "qing1",
+        "wan1"
+      ]
+    },
+    {
+      "form": "清湾",
+      "site": "north",
+      "phones": [
+        "qing2",
+        "wan1"
+      ]
+    },
+    {
+      "form": "不是",
+      "site": "public",
+      "phones": [
+        "bu2",
+        "shi4"
+      ]
+    }
+  ],
+  "targets": {
+    "tv": {
+      "phones": [
+        "qing1",
+        "qing2",
+        "wan1",
+        "bu2",
+        "shi4"
+      ],
+      "pause": true
+    },
+    "review": {
+      "phones": [
+        "qing1",
+        "wan1",
+        "bu2",
+        "shi4"
+      ],
+      "pause": false,
+      "substitutions": [
+        [
+          "qing2",
+          "qing1"
+        ]
+      ]
+    }
+  },
+  "approvedVariants": [
+    {
+      "context": "east/station",
+      "phones": [
+        "wan1",
+        "wan1a"
+      ]
+    }
+  ],
+  "mustDistinguish": [
+    [
+      "青湾",
+      "清湾"
+    ]
+  ],
+  "shapeSlots": {
+    "site": [
+      "east",
+      "north"
+    ],
+    "place": [
+      "青湾",
+      "清湾"
+    ],
+    "quoteTone": [
+      "否认",
+      "确认"
+    ]
+  },
+  "nestedQuote": {
+    "site": "north",
+    "speaker": "N1",
+    "child": {
+      "site": "east",
+      "tokens": [
+        "青",
+        "湾"
+      ]
+    }
+  },
+  "approved": [
+    {
+      "shape": "lead",
+      "site": "east",
+      "place": "青湾",
+      "quoteTone": "确认",
+      "revision": 1,
+      "phones": [
+        "qing1",
+        "wan1"
+      ]
+    }
+  ],
+  "candidateChanges": [
+    {
+      "revision": 2,
+      "site": "east",
+      "boundary": "quote",
+      "form": "青 湾",
+      "phones": [
+        "qing2",
+        "wan1"
+      ]
+    },
+    {
+      "revision": 2,
+      "site": "north",
+      "boundary": "station",
+      "form": "清湾",
+      "phones": [
+        "qing2",
+        "wan1a"
+      ]
+    }
+  ]
+}

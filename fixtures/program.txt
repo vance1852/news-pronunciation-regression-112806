@@ -1,0 +1,5 @@
+site east word 青湾 phones qing1 wan1
+site north word 清湾 phones qing2 wan1
+speaker north quote site east words 青 湾
+shape lead at {site} = station {place} says {quoteTone}
+shape close at east = 「不是」 pause {place}
