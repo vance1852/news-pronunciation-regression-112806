@@ -1,0 +1,26 @@
+{
+  "sentences": 11,
+  "changed": 6,
+  "unchanged": 5,
+  "reaudit": 6,
+  "approvedVariant": 0,
+  "markerOnly": 0,
+  "equivalentCandidateSpans": 5,
+  "approvalsValid": 2,
+  "approvalsSuperseded": 1,
+  "reviewMustDistinguishCollapse": 1,
+  "tvMustDistinguishCollapse": 0,
+  "endpointQueued": {
+    "tv": 10,
+    "review": 4
+  },
+  "endpointHandoff": {
+    "tv": 0,
+    "review": 7
+  },
+  "nextPackUnits": 27,
+  "nextPackQueued": {
+    "tv": 26,
+    "review": 8
+  }
+}

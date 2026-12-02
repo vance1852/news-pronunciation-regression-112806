@@ -1,0 +1,87 @@
+[
+  {
+    "sentenceId": "lead|@east|place=青湾|quoteTone=否认",
+    "spanText": "青湾",
+    "context": {
+      "site": "east",
+      "boundary": "station",
+      "speaker": null,
+      "language": null,
+      "depth": 0,
+      "inQuote": false,
+      "slot": "place"
+    },
+    "selectedPhoneKey": "qing1 wan1",
+    "equivalentPhoneKey": "qing1 wan1a",
+    "groupId": "equiv-1",
+    "candidateRuleId": null
+  },
+  {
+    "sentenceId": "lead|@north|place=青湾|quoteTone=否认",
+    "spanText": "青湾",
+    "context": {
+      "site": "east",
+      "boundary": "station",
+      "speaker": null,
+      "language": null,
+      "depth": 0,
+      "inQuote": false,
+      "slot": "place"
+    },
+    "selectedPhoneKey": "qing1 wan1",
+    "equivalentPhoneKey": "qing1 wan1a",
+    "groupId": "equiv-1",
+    "candidateRuleId": null
+  },
+  {
+    "sentenceId": "lead|@east|place=青湾|quoteTone=确认",
+    "spanText": "青湾",
+    "context": {
+      "site": "east",
+      "boundary": "station",
+      "speaker": null,
+      "language": null,
+      "depth": 0,
+      "inQuote": false,
+      "slot": "place"
+    },
+    "selectedPhoneKey": "qing1 wan1",
+    "equivalentPhoneKey": "qing1 wan1a",
+    "groupId": "equiv-1",
+    "candidateRuleId": null
+  },
+  {
+    "sentenceId": "lead|@north|place=青湾|quoteTone=确认",
+    "spanText": "青湾",
+    "context": {
+      "site": "east",
+      "boundary": "station",
+      "speaker": null,
+      "language": null,
+      "depth": 0,
+      "inQuote": false,
+      "slot": "place"
+    },
+    "selectedPhoneKey": "qing1 wan1",
+    "equivalentPhoneKey": "qing1 wan1a",
+    "groupId": "equiv-1",
+    "candidateRuleId": null
+  },
+  {
+    "sentenceId": "close|@east|place=青湾",
+    "spanText": "青湾",
+    "context": {
+      "site": "east",
+      "boundary": "station",
+      "speaker": null,
+      "language": null,
+      "depth": 0,
+      "inQuote": false,
+      "slot": "place"
+    },
+    "selectedPhoneKey": "qing1 wan1",
+    "equivalentPhoneKey": "qing1 wan1a",
+    "groupId": "equiv-1",
+    "candidateRuleId": null
+  }
+]

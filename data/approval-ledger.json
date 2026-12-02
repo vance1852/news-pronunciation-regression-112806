@@ -1,0 +1,42 @@
+{
+  "ledger": "desk-approval-ledger",
+  "version": 1,
+  "note": "值班台本地核准台账（合成资料）。每条记录只核准实际听检过的稿型语境与读音；词表升级后的新结果不在此列，不会自动放行。",
+  "records": [
+    {
+      "id": "APR-002",
+      "source": "desk-ledger-drill",
+      "shape": "close",
+      "site": "east",
+      "place": "清湾",
+      "revision": 1,
+      "phones": ["qing2", "wan1"],
+      "checkedEndpoints": ["tv"],
+      "context": {
+        "anchorSite": "east",
+        "boundary": "station",
+        "checkedChars": ["清", "湾"],
+        "note": "收尾稿在电视端逐音听核：北记者站站名按本地读法 qing2 wan1"
+      },
+      "note": "该核准针对 rev1 基线读法；rev2 候选规则 CC-2 把同语境默认产物改成 qing2 wan1a"
+    },
+    {
+      "id": "APR-003",
+      "source": "desk-ledger-variant",
+      "shape": "lead",
+      "site": "east",
+      "place": "青湾",
+      "quoteTone": "否认",
+      "revision": 1,
+      "phones": ["qing1", "wan1a"],
+      "checkedEndpoints": ["tv", "review"],
+      "context": {
+        "anchorSite": "east",
+        "boundary": "station",
+        "equivalence": "east/station 语境下 wan1 与 wan1a 为同一播音含义的授权同音变体",
+        "checkedChars": ["青", "湾"]
+      },
+      "note": "已实际听审 wan1a 变体并确认与 wan1 同播音含义；简易回听端经栏目认可等价替换回到公开表 wan1"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "packId": "shapes-next-2026-12",
+  "description": "编辑导入的下一套稿型（本地合成演练包）：保留 lead/close，新增 bulletin 与含引语槽位的 echo。候选集仍为业务封闭输入。",
+  "importedAt": "2026-12-02",
+  "slotCandidates": {
+    "site": ["east", "north"],
+    "place": ["青湾", "清湾"],
+    "quoteTone": ["否认", "确认"],
+    "speaker": ["N1", "N2"]
+  },
+  "shapes": [
+    {
+      "name": "lead",
+      "at": "{site}",
+      "body": "station {place} says {quoteTone}"
+    },
+    {
+      "name": "close",
+      "at": "east",
+      "body": "「不是」 pause {place}"
+    },
+    {
+      "name": "bulletin",
+      "at": "{site}",
+      "body": "brief {place} {quoteTone} pause"
+    },
+    {
+      "name": "echo",
+      "at": "north",
+      "body": "quote {speaker} 「{place}」 confirms {quoteTone}"
+    }
+  ]
+}

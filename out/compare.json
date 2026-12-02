@@ -1,0 +1,706 @@
+{
+  "rows": [
+    {
+      "id": "lead|@east|place=青湾|quoteTone=否认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "青湾",
+        "quoteTone": "否认",
+        "site": "east"
+      },
+      "text": "station 青湾 says 否认",
+      "classes": [
+        "unchanged"
+      ],
+      "worstClass": "unchanged",
+      "worstClassLabel": "未变化",
+      "bucket": "none",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-14",
+          "text": "青湾",
+          "context": {
+            "site": "east",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "unchanged",
+          "classLabel": "未变化",
+          "charDiffs": [],
+          "triggeredRuleIds": [],
+          "equivalenceGroupId": null
+        }
+      ],
+      "triggeredRuleIds": [],
+      "rev1Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Status": "ok"
+    },
+    {
+      "id": "lead|@north|place=青湾|quoteTone=否认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "north",
+      "assignments": {
+        "place": "青湾",
+        "quoteTone": "否认",
+        "site": "north"
+      },
+      "text": "station 青湾 says 否认",
+      "classes": [
+        "unchanged"
+      ],
+      "worstClass": "unchanged",
+      "worstClassLabel": "未变化",
+      "bucket": "none",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-15",
+          "text": "青湾",
+          "context": {
+            "site": "east",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "unchanged",
+          "classLabel": "未变化",
+          "charDiffs": [],
+          "triggeredRuleIds": [],
+          "equivalenceGroupId": null
+        }
+      ],
+      "triggeredRuleIds": [],
+      "rev1Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Status": "ok"
+    },
+    {
+      "id": "lead|@east|place=青湾|quoteTone=确认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "青湾",
+        "quoteTone": "确认",
+        "site": "east"
+      },
+      "text": "station 青湾 says 确认",
+      "classes": [
+        "unchanged"
+      ],
+      "worstClass": "unchanged",
+      "worstClassLabel": "未变化",
+      "bucket": "none",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-16",
+          "text": "青湾",
+          "context": {
+            "site": "east",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "unchanged",
+          "classLabel": "未变化",
+          "charDiffs": [],
+          "triggeredRuleIds": [],
+          "equivalenceGroupId": null
+        }
+      ],
+      "triggeredRuleIds": [],
+      "rev1Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Status": "ok"
+    },
+    {
+      "id": "lead|@north|place=青湾|quoteTone=确认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "north",
+      "assignments": {
+        "place": "青湾",
+        "quoteTone": "确认",
+        "site": "north"
+      },
+      "text": "station 青湾 says 确认",
+      "classes": [
+        "unchanged"
+      ],
+      "worstClass": "unchanged",
+      "worstClassLabel": "未变化",
+      "bucket": "none",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-17",
+          "text": "青湾",
+          "context": {
+            "site": "east",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "unchanged",
+          "classLabel": "未变化",
+          "charDiffs": [],
+          "triggeredRuleIds": [],
+          "equivalenceGroupId": null
+        }
+      ],
+      "triggeredRuleIds": [],
+      "rev1Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Status": "ok"
+    },
+    {
+      "id": "lead|@east|place=清湾|quoteTone=否认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "清湾",
+        "quoteTone": "否认",
+        "site": "east"
+      },
+      "text": "station 清湾 says 否认",
+      "classes": [
+        "variant-out-of-context"
+      ],
+      "worstClass": "variant-out-of-context",
+      "worstClassLabel": "变体超出认可语境（需重新听审）",
+      "bucket": "reaudit",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-18",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "variant-out-of-context",
+          "classLabel": "变体超出认可语境（需重新听审）",
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1",
+              "after": "wan1a",
+              "kind": "marker",
+              "beforeRuleId": "base-token-2-清湾",
+              "afterRuleId": "candidate-rev2-north-station-2-清湾",
+              "knownGroupContext": "east/station"
+            }
+          ],
+          "triggeredRuleIds": [
+            "base-token-2-清湾",
+            "candidate-rev2-north-station-2-清湾"
+          ],
+          "equivalenceGroupId": "equiv-1"
+        }
+      ],
+      "triggeredRuleIds": [
+        "base-token-2-清湾",
+        "candidate-rev2-north-station-2-清湾"
+      ],
+      "rev1Phones": [
+        "qing2",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing2",
+        "wan1a"
+      ],
+      "rev2Status": "conflict"
+    },
+    {
+      "id": "lead|@north|place=清湾|quoteTone=否认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "north",
+      "assignments": {
+        "place": "清湾",
+        "quoteTone": "否认",
+        "site": "north"
+      },
+      "text": "station 清湾 says 否认",
+      "classes": [
+        "variant-out-of-context"
+      ],
+      "worstClass": "variant-out-of-context",
+      "worstClassLabel": "变体超出认可语境（需重新听审）",
+      "bucket": "reaudit",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-19",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "variant-out-of-context",
+          "classLabel": "变体超出认可语境（需重新听审）",
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1",
+              "after": "wan1a",
+              "kind": "marker",
+              "beforeRuleId": "base-token-2-清湾",
+              "afterRuleId": "candidate-rev2-north-station-2-清湾",
+              "knownGroupContext": "east/station"
+            }
+          ],
+          "triggeredRuleIds": [
+            "base-token-2-清湾",
+            "candidate-rev2-north-station-2-清湾"
+          ],
+          "equivalenceGroupId": "equiv-1"
+        }
+      ],
+      "triggeredRuleIds": [
+        "base-token-2-清湾",
+        "candidate-rev2-north-station-2-清湾"
+      ],
+      "rev1Phones": [
+        "qing2",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing2",
+        "wan1a"
+      ],
+      "rev2Status": "conflict"
+    },
+    {
+      "id": "lead|@east|place=清湾|quoteTone=确认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "清湾",
+        "quoteTone": "确认",
+        "site": "east"
+      },
+      "text": "station 清湾 says 确认",
+      "classes": [
+        "variant-out-of-context"
+      ],
+      "worstClass": "variant-out-of-context",
+      "worstClassLabel": "变体超出认可语境（需重新听审）",
+      "bucket": "reaudit",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-20",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "variant-out-of-context",
+          "classLabel": "变体超出认可语境（需重新听审）",
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1",
+              "after": "wan1a",
+              "kind": "marker",
+              "beforeRuleId": "base-token-2-清湾",
+              "afterRuleId": "candidate-rev2-north-station-2-清湾",
+              "knownGroupContext": "east/station"
+            }
+          ],
+          "triggeredRuleIds": [
+            "base-token-2-清湾",
+            "candidate-rev2-north-station-2-清湾"
+          ],
+          "equivalenceGroupId": "equiv-1"
+        }
+      ],
+      "triggeredRuleIds": [
+        "base-token-2-清湾",
+        "candidate-rev2-north-station-2-清湾"
+      ],
+      "rev1Phones": [
+        "qing2",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing2",
+        "wan1a"
+      ],
+      "rev2Status": "conflict"
+    },
+    {
+      "id": "lead|@north|place=清湾|quoteTone=确认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "north",
+      "assignments": {
+        "place": "清湾",
+        "quoteTone": "确认",
+        "site": "north"
+      },
+      "text": "station 清湾 says 确认",
+      "classes": [
+        "variant-out-of-context"
+      ],
+      "worstClass": "variant-out-of-context",
+      "worstClassLabel": "变体超出认可语境（需重新听审）",
+      "bucket": "reaudit",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-21",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "variant-out-of-context",
+          "classLabel": "变体超出认可语境（需重新听审）",
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1",
+              "after": "wan1a",
+              "kind": "marker",
+              "beforeRuleId": "base-token-2-清湾",
+              "afterRuleId": "candidate-rev2-north-station-2-清湾",
+              "knownGroupContext": "east/station"
+            }
+          ],
+          "triggeredRuleIds": [
+            "base-token-2-清湾",
+            "candidate-rev2-north-station-2-清湾"
+          ],
+          "equivalenceGroupId": "equiv-1"
+        }
+      ],
+      "triggeredRuleIds": [
+        "base-token-2-清湾",
+        "candidate-rev2-north-station-2-清湾"
+      ],
+      "rev1Phones": [
+        "qing2",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing2",
+        "wan1a"
+      ],
+      "rev2Status": "conflict"
+    },
+    {
+      "id": "close|@east|place=青湾",
+      "kind": "shape",
+      "shapeName": "close",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "青湾"
+      },
+      "text": "「不是」 ␣PAUSE␣ 青湾",
+      "classes": [
+        "unchanged",
+        "unchanged"
+      ],
+      "worstClass": "unchanged",
+      "worstClassLabel": "未变化",
+      "bucket": "none",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-22",
+          "text": "不是",
+          "context": {
+            "site": "public",
+            "boundary": "quote",
+            "speaker": null,
+            "language": null,
+            "depth": 1,
+            "inQuote": true
+          },
+          "class": "unchanged",
+          "classLabel": "未变化",
+          "charDiffs": [],
+          "triggeredRuleIds": [],
+          "equivalenceGroupId": null
+        },
+        {
+          "index": 1,
+          "spanId": "span-23",
+          "text": "青湾",
+          "context": {
+            "site": "east",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "unchanged",
+          "classLabel": "未变化",
+          "charDiffs": [],
+          "triggeredRuleIds": [],
+          "equivalenceGroupId": null
+        }
+      ],
+      "triggeredRuleIds": [],
+      "rev1Phones": [
+        "bu2",
+        "shi4",
+        "qing1",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "bu2",
+        "shi4",
+        "qing1",
+        "wan1"
+      ],
+      "rev2Status": "ok"
+    },
+    {
+      "id": "close|@east|place=清湾",
+      "kind": "shape",
+      "shapeName": "close",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "清湾"
+      },
+      "text": "「不是」 ␣PAUSE␣ 清湾",
+      "classes": [
+        "unchanged",
+        "variant-out-of-context"
+      ],
+      "worstClass": "variant-out-of-context",
+      "worstClassLabel": "变体超出认可语境（需重新听审）",
+      "bucket": "reaudit",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-24",
+          "text": "不是",
+          "context": {
+            "site": "public",
+            "boundary": "quote",
+            "speaker": null,
+            "language": null,
+            "depth": 1,
+            "inQuote": true
+          },
+          "class": "unchanged",
+          "classLabel": "未变化",
+          "charDiffs": [],
+          "triggeredRuleIds": [],
+          "equivalenceGroupId": null
+        },
+        {
+          "index": 1,
+          "spanId": "span-25",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "class": "variant-out-of-context",
+          "classLabel": "变体超出认可语境（需重新听审）",
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1",
+              "after": "wan1a",
+              "kind": "marker",
+              "beforeRuleId": "base-token-2-清湾",
+              "afterRuleId": "candidate-rev2-north-station-2-清湾",
+              "knownGroupContext": "east/station"
+            }
+          ],
+          "triggeredRuleIds": [
+            "base-token-2-清湾",
+            "candidate-rev2-north-station-2-清湾"
+          ],
+          "equivalenceGroupId": "equiv-1"
+        }
+      ],
+      "triggeredRuleIds": [
+        "base-token-2-清湾",
+        "candidate-rev2-north-station-2-清湾"
+      ],
+      "rev1Phones": [
+        "bu2",
+        "shi4",
+        "qing2",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "bu2",
+        "shi4",
+        "qing2",
+        "wan1a"
+      ],
+      "rev2Status": "conflict"
+    },
+    {
+      "id": "quote:quote-nested-fixture",
+      "kind": "quote",
+      "shapeName": "nested-quote",
+      "anchorSite": "north",
+      "assignments": {},
+      "text": "青湾",
+      "classes": [
+        "audible-change"
+      ],
+      "worstClass": "audible-change",
+      "worstClassLabel": "可听读音差异（需重新听审）",
+      "bucket": "reaudit",
+      "spanChanges": [
+        {
+          "index": 0,
+          "spanId": "span-26",
+          "text": "青湾",
+          "context": {
+            "site": "east",
+            "boundary": "quote",
+            "speaker": "N1",
+            "language": null,
+            "depth": 1,
+            "speakerSite": "north"
+          },
+          "class": "audible-change",
+          "classLabel": "可听读音差异（需重新听审）",
+          "charDiffs": [
+            {
+              "index": 0,
+              "char": "青",
+              "before": "qing1",
+              "after": "qing2",
+              "kind": "audible",
+              "beforeRuleId": "base-token-1-青湾",
+              "afterRuleId": "candidate-rev2-east-quote-1-青_湾"
+            }
+          ],
+          "triggeredRuleIds": [
+            "base-token-1-青湾",
+            "candidate-rev2-east-quote-1-青_湾"
+          ],
+          "equivalenceGroupId": null
+        }
+      ],
+      "triggeredRuleIds": [
+        "base-token-1-青湾",
+        "candidate-rev2-east-quote-1-青_湾"
+      ],
+      "rev1Phones": [
+        "qing1",
+        "wan1"
+      ],
+      "rev2Phones": [
+        "qing2",
+        "wan1"
+      ],
+      "rev2Status": "ok"
+    }
+  ],
+  "summary": {
+    "total": 11,
+    "unchanged": 5,
+    "markerOnly": 0,
+    "approvedVariant": 0,
+    "reaudit": 6,
+    "byClass": {
+      "unchanged": 5,
+      "marker-only": 0,
+      "approved-variant": 0,
+      "variant-out-of-context": 5,
+      "audible-change": 1,
+      "span-added": 0,
+      "span-removed": 0
+    }
+  },
+  "classLabels": {
+    "unchanged": "未变化",
+    "marker-only": "纯标记变化",
+    "approved-variant": "栏目认可的同音变体",
+    "variant-out-of-context": "变体超出认可语境（需重新听审）",
+    "audible-change": "可听读音差异（需重新听审）",
+    "span-added": "新增读音段",
+    "span-removed": "读音段消失"
+  }
+}

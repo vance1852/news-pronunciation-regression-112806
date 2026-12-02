@@ -1,0 +1,2 @@
+APR-FIXTURE-001	lead|@east|place=青湾|quoteTone=确认	[valid-exact]	qing1 wan1
+APR-003	lead|@east|place=青湾|quoteTone=否认	[valid-approved-variant]	qing1 wan1

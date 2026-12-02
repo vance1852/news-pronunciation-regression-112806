@@ -1,0 +1,11 @@
+{
+  "name": "值班台栏目策略（本地合成）",
+  "version": 1,
+  "protectedWords": [
+    "不是"
+  ],
+  "protectedNote": "否定词属于受保护语义段：端侧适配不得使其音素无法表示或被规则跨边界吞掉。",
+  "pauseNote": "显式 pause 标记为词间停顿；仅当播音端资料 pause=true 时可写入端输入，否则必须报告停顿消失并移交。",
+  "equivalenceSource": "fixtures/scenario.json#approvedVariants",
+  "mustDistinguishSource": "fixtures/scenario.json#mustDistinguish"
+}

@@ -1,0 +1,879 @@
+{
+  "endpointId": "tv",
+  "profile": {
+    "id": "tv",
+    "phones": [
+      "qing1",
+      "qing2",
+      "wan1",
+      "bu2",
+      "shi4"
+    ],
+    "pause": true,
+    "substitutions": []
+  },
+  "routes": [
+    {
+      "id": "lead|@east|place=青湾|quoteTone=否认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "青湾",
+        "quoteTone": "否认",
+        "site": "east"
+      },
+      "text": "station 青湾 says 否认",
+      "lane": "verified",
+      "laneLabel": "独立核定片段导出",
+      "deliverable": true,
+      "auditPending": false,
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "phoneLine": "qing1 wan1",
+      "primaryPhoneLine": "qing1 wan1",
+      "previewLine": "qing1 wan1",
+      "adaptations": [
+        {
+          "spanId": "span-27",
+          "word": "青湾",
+          "char": "湾",
+          "from": "wan1a",
+          "to": "wan1",
+          "path": "column-equivalence",
+          "policyApproved": true,
+          "groupId": "equiv-1"
+        }
+      ],
+      "findings": [],
+      "conflicts": [],
+      "status": "ok",
+      "pinApplied": {
+        "approvalId": "APR-003",
+        "spanId": "span-27",
+        "candidateId": "cand-27-i231ac"
+      },
+      "alternative": null,
+      "routeNote": [
+        "按核准记录 APR-003 的已核读音选定",
+        "wan1a→wan1（column-equivalence，栏目认可等价）"
+      ]
+    },
+    {
+      "id": "lead|@north|place=青湾|quoteTone=否认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "north",
+      "assignments": {
+        "place": "青湾",
+        "quoteTone": "否认",
+        "site": "north"
+      },
+      "text": "station 青湾 says 否认",
+      "lane": "deliver",
+      "laneLabel": "直读可交付",
+      "deliverable": true,
+      "auditPending": false,
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "phoneLine": "qing1 wan1",
+      "primaryPhoneLine": "qing1 wan1",
+      "previewLine": "qing1 wan1",
+      "adaptations": [],
+      "findings": [],
+      "conflicts": [],
+      "status": "ok",
+      "pinApplied": null,
+      "alternative": null,
+      "routeNote": []
+    },
+    {
+      "id": "lead|@east|place=青湾|quoteTone=确认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "青湾",
+        "quoteTone": "确认",
+        "site": "east"
+      },
+      "text": "station 青湾 says 确认",
+      "lane": "verified",
+      "laneLabel": "独立核定片段导出",
+      "deliverable": true,
+      "auditPending": false,
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "phoneLine": "qing1 wan1",
+      "primaryPhoneLine": "qing1 wan1",
+      "previewLine": "qing1 wan1",
+      "adaptations": [],
+      "findings": [],
+      "conflicts": [],
+      "status": "ok",
+      "pinApplied": {
+        "approvalId": "APR-FIXTURE-001",
+        "spanId": "span-29",
+        "candidateId": "cand-29-oqyv8p"
+      },
+      "alternative": null,
+      "routeNote": [
+        "按核准记录 APR-FIXTURE-001 的已核读音选定"
+      ]
+    },
+    {
+      "id": "lead|@north|place=青湾|quoteTone=确认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "north",
+      "assignments": {
+        "place": "青湾",
+        "quoteTone": "确认",
+        "site": "north"
+      },
+      "text": "station 青湾 says 确认",
+      "lane": "deliver",
+      "laneLabel": "直读可交付",
+      "deliverable": true,
+      "auditPending": false,
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "phoneLine": "qing1 wan1",
+      "primaryPhoneLine": "qing1 wan1",
+      "previewLine": "qing1 wan1",
+      "adaptations": [],
+      "findings": [],
+      "conflicts": [],
+      "status": "ok",
+      "pinApplied": null,
+      "alternative": null,
+      "routeNote": []
+    },
+    {
+      "id": "lead|@east|place=清湾|quoteTone=否认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "清湾",
+        "quoteTone": "否认",
+        "site": "east"
+      },
+      "text": "station 清湾 says 否认",
+      "lane": "alternative",
+      "laneLabel": "合格候选替代路线",
+      "deliverable": true,
+      "auditPending": true,
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "phoneLine": "qing2 wan1",
+      "primaryPhoneLine": "qing2 ?wan1a",
+      "previewLine": "qing2 ?wan1a",
+      "adaptations": [],
+      "findings": [
+        {
+          "code": "phone-unsupported",
+          "severity": "block",
+          "endpoint": "tv",
+          "sentenceId": "lead|@east|place=清湾|quoteTone=否认",
+          "word": "清湾",
+          "char": "湾",
+          "phone": "wan1a",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "message": "音素 wan1a（清湾 第 2 字「湾」）在 tv 无法表示"
+        }
+      ],
+      "conflicts": [
+        {
+          "type": "variant-outside-approved-context",
+          "spanId": "span-31",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1a",
+              "after": "wan1",
+              "kind": "marker",
+              "selectedPhone": "wan1a",
+              "alternativePhone": "wan1",
+              "selectedRuleId": "candidate-rev2-north-station-2-清湾",
+              "alternativeRuleId": "base-token-2-清湾",
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "alternatives": [
+            {
+              "candidateId": "cand-31-3auuk3",
+              "phones": [
+                "qing2",
+                "wan1"
+              ],
+              "ruleId": "base-token-2-清湾",
+              "ruleOrigin": "scenario.tokens",
+              "matchType": "rule",
+              "relation": "marker-divergence-outside-approved-context",
+              "diffs": [
+                {
+                  "index": 1,
+                  "char": "湾",
+                  "before": "wan1a",
+                  "after": "wan1",
+                  "kind": "marker"
+                }
+              ],
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "triggeredRuleIds": [
+            "candidate-rev2-north-station-2-清湾",
+            "base-token-2-清湾"
+          ]
+        }
+      ],
+      "status": "conflict",
+      "pinApplied": null,
+      "alternative": {
+        "viaSpanId": "span-31",
+        "candidateId": "cand-31-3auuk3",
+        "ruleId": "base-token-2-清湾",
+        "matchType": "rule",
+        "phones": [
+          "qing2",
+          "wan1"
+        ],
+        "phoneLine": "qing2 wan1"
+      },
+      "routeNote": [
+        "主选读法在 tv 受阻，改用封闭候选中的合格路线（规则 base-token-2-清湾）"
+      ]
+    },
+    {
+      "id": "lead|@north|place=清湾|quoteTone=否认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "north",
+      "assignments": {
+        "place": "清湾",
+        "quoteTone": "否认",
+        "site": "north"
+      },
+      "text": "station 清湾 says 否认",
+      "lane": "alternative",
+      "laneLabel": "合格候选替代路线",
+      "deliverable": true,
+      "auditPending": true,
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "phoneLine": "qing2 wan1",
+      "primaryPhoneLine": "qing2 ?wan1a",
+      "previewLine": "qing2 ?wan1a",
+      "adaptations": [],
+      "findings": [
+        {
+          "code": "phone-unsupported",
+          "severity": "block",
+          "endpoint": "tv",
+          "sentenceId": "lead|@north|place=清湾|quoteTone=否认",
+          "word": "清湾",
+          "char": "湾",
+          "phone": "wan1a",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "message": "音素 wan1a（清湾 第 2 字「湾」）在 tv 无法表示"
+        }
+      ],
+      "conflicts": [
+        {
+          "type": "variant-outside-approved-context",
+          "spanId": "span-32",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1a",
+              "after": "wan1",
+              "kind": "marker",
+              "selectedPhone": "wan1a",
+              "alternativePhone": "wan1",
+              "selectedRuleId": "candidate-rev2-north-station-2-清湾",
+              "alternativeRuleId": "base-token-2-清湾",
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "alternatives": [
+            {
+              "candidateId": "cand-32-756dp3",
+              "phones": [
+                "qing2",
+                "wan1"
+              ],
+              "ruleId": "base-token-2-清湾",
+              "ruleOrigin": "scenario.tokens",
+              "matchType": "rule",
+              "relation": "marker-divergence-outside-approved-context",
+              "diffs": [
+                {
+                  "index": 1,
+                  "char": "湾",
+                  "before": "wan1a",
+                  "after": "wan1",
+                  "kind": "marker"
+                }
+              ],
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "triggeredRuleIds": [
+            "candidate-rev2-north-station-2-清湾",
+            "base-token-2-清湾"
+          ]
+        }
+      ],
+      "status": "conflict",
+      "pinApplied": null,
+      "alternative": {
+        "viaSpanId": "span-32",
+        "candidateId": "cand-32-756dp3",
+        "ruleId": "base-token-2-清湾",
+        "matchType": "rule",
+        "phones": [
+          "qing2",
+          "wan1"
+        ],
+        "phoneLine": "qing2 wan1"
+      },
+      "routeNote": [
+        "主选读法在 tv 受阻，改用封闭候选中的合格路线（规则 base-token-2-清湾）"
+      ]
+    },
+    {
+      "id": "lead|@east|place=清湾|quoteTone=确认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "清湾",
+        "quoteTone": "确认",
+        "site": "east"
+      },
+      "text": "station 清湾 says 确认",
+      "lane": "alternative",
+      "laneLabel": "合格候选替代路线",
+      "deliverable": true,
+      "auditPending": true,
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "phoneLine": "qing2 wan1",
+      "primaryPhoneLine": "qing2 ?wan1a",
+      "previewLine": "qing2 ?wan1a",
+      "adaptations": [],
+      "findings": [
+        {
+          "code": "phone-unsupported",
+          "severity": "block",
+          "endpoint": "tv",
+          "sentenceId": "lead|@east|place=清湾|quoteTone=确认",
+          "word": "清湾",
+          "char": "湾",
+          "phone": "wan1a",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "message": "音素 wan1a（清湾 第 2 字「湾」）在 tv 无法表示"
+        }
+      ],
+      "conflicts": [
+        {
+          "type": "variant-outside-approved-context",
+          "spanId": "span-33",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1a",
+              "after": "wan1",
+              "kind": "marker",
+              "selectedPhone": "wan1a",
+              "alternativePhone": "wan1",
+              "selectedRuleId": "candidate-rev2-north-station-2-清湾",
+              "alternativeRuleId": "base-token-2-清湾",
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "alternatives": [
+            {
+              "candidateId": "cand-33-nm0yex",
+              "phones": [
+                "qing2",
+                "wan1"
+              ],
+              "ruleId": "base-token-2-清湾",
+              "ruleOrigin": "scenario.tokens",
+              "matchType": "rule",
+              "relation": "marker-divergence-outside-approved-context",
+              "diffs": [
+                {
+                  "index": 1,
+                  "char": "湾",
+                  "before": "wan1a",
+                  "after": "wan1",
+                  "kind": "marker"
+                }
+              ],
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "triggeredRuleIds": [
+            "candidate-rev2-north-station-2-清湾",
+            "base-token-2-清湾"
+          ]
+        }
+      ],
+      "status": "conflict",
+      "pinApplied": null,
+      "alternative": {
+        "viaSpanId": "span-33",
+        "candidateId": "cand-33-nm0yex",
+        "ruleId": "base-token-2-清湾",
+        "matchType": "rule",
+        "phones": [
+          "qing2",
+          "wan1"
+        ],
+        "phoneLine": "qing2 wan1"
+      },
+      "routeNote": [
+        "主选读法在 tv 受阻，改用封闭候选中的合格路线（规则 base-token-2-清湾）"
+      ]
+    },
+    {
+      "id": "lead|@north|place=清湾|quoteTone=确认",
+      "kind": "shape",
+      "shapeName": "lead",
+      "anchorSite": "north",
+      "assignments": {
+        "place": "清湾",
+        "quoteTone": "确认",
+        "site": "north"
+      },
+      "text": "station 清湾 says 确认",
+      "lane": "alternative",
+      "laneLabel": "合格候选替代路线",
+      "deliverable": true,
+      "auditPending": true,
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "phoneLine": "qing2 wan1",
+      "primaryPhoneLine": "qing2 ?wan1a",
+      "previewLine": "qing2 ?wan1a",
+      "adaptations": [],
+      "findings": [
+        {
+          "code": "phone-unsupported",
+          "severity": "block",
+          "endpoint": "tv",
+          "sentenceId": "lead|@north|place=清湾|quoteTone=确认",
+          "word": "清湾",
+          "char": "湾",
+          "phone": "wan1a",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "message": "音素 wan1a（清湾 第 2 字「湾」）在 tv 无法表示"
+        }
+      ],
+      "conflicts": [
+        {
+          "type": "variant-outside-approved-context",
+          "spanId": "span-34",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1a",
+              "after": "wan1",
+              "kind": "marker",
+              "selectedPhone": "wan1a",
+              "alternativePhone": "wan1",
+              "selectedRuleId": "candidate-rev2-north-station-2-清湾",
+              "alternativeRuleId": "base-token-2-清湾",
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "alternatives": [
+            {
+              "candidateId": "cand-34-845qgm",
+              "phones": [
+                "qing2",
+                "wan1"
+              ],
+              "ruleId": "base-token-2-清湾",
+              "ruleOrigin": "scenario.tokens",
+              "matchType": "rule",
+              "relation": "marker-divergence-outside-approved-context",
+              "diffs": [
+                {
+                  "index": 1,
+                  "char": "湾",
+                  "before": "wan1a",
+                  "after": "wan1",
+                  "kind": "marker"
+                }
+              ],
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "triggeredRuleIds": [
+            "candidate-rev2-north-station-2-清湾",
+            "base-token-2-清湾"
+          ]
+        }
+      ],
+      "status": "conflict",
+      "pinApplied": null,
+      "alternative": {
+        "viaSpanId": "span-34",
+        "candidateId": "cand-34-845qgm",
+        "ruleId": "base-token-2-清湾",
+        "matchType": "rule",
+        "phones": [
+          "qing2",
+          "wan1"
+        ],
+        "phoneLine": "qing2 wan1"
+      },
+      "routeNote": [
+        "主选读法在 tv 受阻，改用封闭候选中的合格路线（规则 base-token-2-清湾）"
+      ]
+    },
+    {
+      "id": "close|@east|place=青湾",
+      "kind": "shape",
+      "shapeName": "close",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "青湾"
+      },
+      "text": "「不是」 ␣PAUSE␣ 青湾",
+      "lane": "deliver",
+      "laneLabel": "直读可交付",
+      "deliverable": true,
+      "auditPending": false,
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "phoneLine": "bu2 shi4 PAUSE qing1 wan1",
+      "primaryPhoneLine": "bu2 shi4 PAUSE qing1 wan1",
+      "previewLine": "bu2 shi4 PAUSE qing1 wan1",
+      "adaptations": [],
+      "findings": [],
+      "conflicts": [],
+      "status": "ok",
+      "pinApplied": null,
+      "alternative": null,
+      "routeNote": []
+    },
+    {
+      "id": "close|@east|place=清湾",
+      "kind": "shape",
+      "shapeName": "close",
+      "anchorSite": "east",
+      "assignments": {
+        "place": "清湾"
+      },
+      "text": "「不是」 ␣PAUSE␣ 清湾",
+      "lane": "verified",
+      "laneLabel": "独立核定片段导出",
+      "deliverable": true,
+      "auditPending": false,
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "phoneLine": "bu2 shi4 PAUSE qing2 wan1",
+      "primaryPhoneLine": "bu2 shi4 PAUSE qing2 wan1",
+      "previewLine": "bu2 shi4 PAUSE qing2 wan1",
+      "adaptations": [],
+      "findings": [],
+      "conflicts": [
+        {
+          "type": "variant-outside-approved-context",
+          "spanId": "span-38",
+          "text": "清湾",
+          "context": {
+            "site": "north",
+            "boundary": "station",
+            "speaker": null,
+            "language": null,
+            "depth": 0,
+            "inQuote": false,
+            "slot": "place"
+          },
+          "charDiffs": [
+            {
+              "index": 1,
+              "char": "湾",
+              "before": "wan1a",
+              "after": "wan1",
+              "kind": "marker",
+              "selectedPhone": "wan1a",
+              "alternativePhone": "wan1",
+              "selectedRuleId": "candidate-rev2-north-station-2-清湾",
+              "alternativeRuleId": "base-token-2-清湾",
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "alternatives": [
+            {
+              "candidateId": "cand-38-9ngqgv",
+              "phones": [
+                "qing2",
+                "wan1"
+              ],
+              "ruleId": "base-token-2-清湾",
+              "ruleOrigin": "scenario.tokens",
+              "matchType": "rule",
+              "relation": "marker-divergence-outside-approved-context",
+              "diffs": [
+                {
+                  "index": 1,
+                  "char": "湾",
+                  "before": "wan1a",
+                  "after": "wan1",
+                  "kind": "marker"
+                }
+              ],
+              "triggeredRuleIds": [
+                "candidate-rev2-north-station-2-清湾",
+                "base-token-2-清湾"
+              ]
+            }
+          ],
+          "triggeredRuleIds": [
+            "candidate-rev2-north-station-2-清湾",
+            "base-token-2-清湾"
+          ]
+        }
+      ],
+      "status": "conflict",
+      "pinApplied": {
+        "approvalId": "APR-002",
+        "spanId": "span-38",
+        "candidateId": "cand-38-9ngqgv"
+      },
+      "alternative": null,
+      "routeNote": [
+        "按核准记录 APR-002 的已核读音选定"
+      ]
+    },
+    {
+      "id": "quote:quote-nested-fixture",
+      "kind": "quote",
+      "shapeName": "nested-quote",
+      "anchorSite": "north",
+      "assignments": {},
+      "text": "青湾",
+      "lane": "audition",
+      "laneLabel": "待听审（差异未决）",
+      "deliverable": false,
+      "auditPending": true,
+      "changeBucket": "reaudit",
+      "worstClass": "audible-change",
+      "phoneLine": "qing2 wan1",
+      "primaryPhoneLine": "qing2 wan1",
+      "previewLine": "qing2 wan1",
+      "adaptations": [],
+      "findings": [],
+      "conflicts": [],
+      "status": "ok",
+      "pinApplied": null,
+      "alternative": null,
+      "routeNote": [
+        "词表升级比较判定为「可听读音差异（需重新听审）」，新产物在听审前不自动排播"
+      ]
+    }
+  ],
+  "batchFindings": [
+    {
+      "code": "phone-unsupported",
+      "severity": "block",
+      "endpoint": "tv",
+      "sentenceId": "lead|@east|place=清湾|quoteTone=否认",
+      "word": "清湾",
+      "char": "湾",
+      "phone": "wan1a",
+      "context": {
+        "site": "north",
+        "boundary": "station",
+        "speaker": null,
+        "language": null,
+        "depth": 0,
+        "inQuote": false,
+        "slot": "place"
+      },
+      "message": "音素 wan1a（清湾 第 2 字「湾」）在 tv 无法表示"
+    },
+    {
+      "code": "phone-unsupported",
+      "severity": "block",
+      "endpoint": "tv",
+      "sentenceId": "lead|@north|place=清湾|quoteTone=否认",
+      "word": "清湾",
+      "char": "湾",
+      "phone": "wan1a",
+      "context": {
+        "site": "north",
+        "boundary": "station",
+        "speaker": null,
+        "language": null,
+        "depth": 0,
+        "inQuote": false,
+        "slot": "place"
+      },
+      "message": "音素 wan1a（清湾 第 2 字「湾」）在 tv 无法表示"
+    },
+    {
+      "code": "phone-unsupported",
+      "severity": "block",
+      "endpoint": "tv",
+      "sentenceId": "lead|@east|place=清湾|quoteTone=确认",
+      "word": "清湾",
+      "char": "湾",
+      "phone": "wan1a",
+      "context": {
+        "site": "north",
+        "boundary": "station",
+        "speaker": null,
+        "language": null,
+        "depth": 0,
+        "inQuote": false,
+        "slot": "place"
+      },
+      "message": "音素 wan1a（清湾 第 2 字「湾」）在 tv 无法表示"
+    },
+    {
+      "code": "phone-unsupported",
+      "severity": "block",
+      "endpoint": "tv",
+      "sentenceId": "lead|@north|place=清湾|quoteTone=确认",
+      "word": "清湾",
+      "char": "湾",
+      "phone": "wan1a",
+      "context": {
+        "site": "north",
+        "boundary": "station",
+        "speaker": null,
+        "language": null,
+        "depth": 0,
+        "inQuote": false,
+        "slot": "place"
+      },
+      "message": "音素 wan1a（清湾 第 2 字「湾」）在 tv 无法表示"
+    }
+  ],
+  "collapseFindings": [],
+  "protectedFindings": [],
+  "pauseFindings": [],
+  "counts": {
+    "total": 11,
+    "queued": 10,
+    "deliver": 3,
+    "adapted": 0,
+    "verified": 3,
+    "alternative": 4,
+    "audition": 1,
+    "human": 0,
+    "blocked": 0
+  }
+}

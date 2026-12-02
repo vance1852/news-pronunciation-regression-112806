@@ -1,0 +1,19 @@
+{
+  "name": "broadcast-pronunciation-compiler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "播报发音规则的编译与词表升级听审工具（Node.js 标准库 ESM）",
+  "engines": {
+    "node": ">=24.22.2"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.mjs all",
+    "compile": "node cli.mjs compile",
+    "compare": "node cli.mjs compare",
+    "audit": "node cli.mjs audit",
+    "report": "node cli.mjs all"
+  },
+  "license": "UNLICENSED"
+}

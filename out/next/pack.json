@@ -1,0 +1,11 @@
+{
+  "packId": "shapes-next-2026-12",
+  "description": "编辑导入的下一套稿型（本地合成演练包）：保留 lead/close，新增 bulletin 与含引语槽位的 echo。候选集仍为业务封闭输入。",
+  "shapeNames": [
+    "lead",
+    "close",
+    "bulletin",
+    "echo"
+  ],
+  "unitCount": 27
+}

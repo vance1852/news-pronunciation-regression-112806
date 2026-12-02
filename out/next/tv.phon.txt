@@ -1,0 +1,26 @@
+lead|@east|place=青湾|quoteTone=否认	[verified]	qing1 wan1
+lead|@north|place=青湾|quoteTone=否认	[deliver]	qing1 wan1
+lead|@east|place=青湾|quoteTone=确认	[verified]	qing1 wan1
+lead|@north|place=青湾|quoteTone=确认	[deliver]	qing1 wan1
+lead|@east|place=清湾|quoteTone=否认	[alternative]	qing2 wan1
+lead|@north|place=清湾|quoteTone=否认	[alternative]	qing2 wan1
+lead|@east|place=清湾|quoteTone=确认	[alternative]	qing2 wan1
+lead|@north|place=清湾|quoteTone=确认	[alternative]	qing2 wan1
+close|@east|place=青湾	[deliver]	bu2 shi4 PAUSE qing1 wan1
+close|@east|place=清湾	[verified]	bu2 shi4 PAUSE qing2 wan1
+bulletin|@east|place=青湾|quoteTone=否认	[deliver]	qing1 wan1 PAUSE
+bulletin|@north|place=青湾|quoteTone=否认	[deliver]	qing1 wan1 PAUSE
+bulletin|@east|place=青湾|quoteTone=确认	[deliver]	qing1 wan1 PAUSE
+bulletin|@north|place=青湾|quoteTone=确认	[deliver]	qing1 wan1 PAUSE
+bulletin|@east|place=清湾|quoteTone=否认	[alternative]	qing2 wan1 PAUSE
+bulletin|@north|place=清湾|quoteTone=否认	[alternative]	qing2 wan1 PAUSE
+bulletin|@east|place=清湾|quoteTone=确认	[alternative]	qing2 wan1 PAUSE
+bulletin|@north|place=清湾|quoteTone=确认	[alternative]	qing2 wan1 PAUSE
+echo|@north|place=青湾|quoteTone=否认|speaker=N1	[deliver]	qing1 wan1
+echo|@north|place=青湾|quoteTone=确认|speaker=N1	[deliver]	qing1 wan1
+echo|@north|place=清湾|quoteTone=否认|speaker=N1	[deliver]	qing2 wan1
+echo|@north|place=清湾|quoteTone=确认|speaker=N1	[deliver]	qing2 wan1
+echo|@north|place=青湾|quoteTone=否认|speaker=N2	[deliver]	qing1 wan1
+echo|@north|place=青湾|quoteTone=确认|speaker=N2	[deliver]	qing1 wan1
+echo|@north|place=清湾|quoteTone=否认|speaker=N2	[deliver]	qing2 wan1
+echo|@north|place=清湾|quoteTone=确认|speaker=N2	[deliver]	qing2 wan1

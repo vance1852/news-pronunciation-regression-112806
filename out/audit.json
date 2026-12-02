@@ -1,0 +1,122 @@
+{
+  "evaluations": [
+    {
+      "approvalId": "APR-FIXTURE-001",
+      "source": "fixtures/scenario.json#approved",
+      "key": "lead|@east|place=青湾|quoteTone=确认",
+      "shape": "lead",
+      "site": "east",
+      "place": "青湾",
+      "quoteTone": "确认",
+      "revision": 1,
+      "phones": [
+        "qing1",
+        "wan1"
+      ],
+      "checkedEndpoints": null,
+      "note": null,
+      "rev1Matched": true,
+      "status": "valid-exact",
+      "causeRules": [],
+      "charDiffs": [],
+      "detail": "rev2 默认编译的选定读音与核准读音逐音一致，核准继续有效，可导出。"
+    },
+    {
+      "approvalId": "APR-002",
+      "source": "desk-ledger-drill",
+      "key": "close|@east|place=清湾",
+      "shape": "close",
+      "site": "east",
+      "place": "清湾",
+      "quoteTone": null,
+      "revision": 1,
+      "phones": [
+        "qing2",
+        "wan1"
+      ],
+      "checkedEndpoints": [
+        "tv"
+      ],
+      "note": "该核准针对 rev1 基线读法；rev2 候选规则 CC-2 把同语境默认产物改成 qing2 wan1a",
+      "rev1Matched": false,
+      "status": "superseded-by-new-rule",
+      "causeRules": [
+        {
+          "ruleId": "candidate-rev2-north-station-2-清湾",
+          "origin": "scenario.candidateChanges",
+          "revision": 2,
+          "site": "north",
+          "boundary": "station",
+          "form": "清湾",
+          "phones": [
+            "qing2",
+            "wan1a"
+          ],
+          "isNewCandidate": true
+        },
+        {
+          "ruleId": "base-token-2-清湾",
+          "origin": "scenario.tokens",
+          "revision": 1,
+          "site": "north",
+          "boundary": "any",
+          "form": "清湾",
+          "phones": [
+            "qing2",
+            "wan1"
+          ],
+          "isNewCandidate": false
+        }
+      ],
+      "charDiffs": [
+        {
+          "index": 1,
+          "char": "湾",
+          "before": "wan1",
+          "after": "wan1a",
+          "kind": "marker"
+        }
+      ],
+      "detail": "核准读音 qing2 wan1 仍是适用候选（base-token-2-清湾），但 rev2 优先级更高的规则把默认产物改为 qing2 wan1a；旧核准不覆盖新读音，需重新听审。"
+    },
+    {
+      "approvalId": "APR-003",
+      "source": "desk-ledger-variant",
+      "key": "lead|@east|place=青湾|quoteTone=否认",
+      "shape": "lead",
+      "site": "east",
+      "place": "青湾",
+      "quoteTone": "否认",
+      "revision": 1,
+      "phones": [
+        "qing1",
+        "wan1a"
+      ],
+      "checkedEndpoints": [
+        "tv",
+        "review"
+      ],
+      "note": "已实际听审 wan1a 变体并确认与 wan1 同播音含义；简易回听端经栏目认可等价替换回到公开表 wan1",
+      "rev1Matched": false,
+      "status": "valid-approved-variant",
+      "causeRules": [],
+      "charDiffs": [
+        {
+          "index": 1,
+          "char": "湾",
+          "before": "wan1a",
+          "after": "wan1",
+          "kind": "marker"
+        }
+      ],
+      "detail": "核准读音 qing1 wan1a 属于栏目认可同音变体（equiv-1），当前选定为 qing1 wan1；按核准语境与读音导出，端侧走认可等价替换。"
+    }
+  ],
+  "summary": {
+    "total": 3,
+    "valid": 2,
+    "superseded": 1,
+    "lost": 0,
+    "missing": 0
+  }
+}

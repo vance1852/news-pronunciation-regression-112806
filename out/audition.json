@@ -1,0 +1,169 @@
+[
+  {
+    "id": "lead|@east|place=清湾|quoteTone=否认",
+    "shapeName": "lead",
+    "text": "station 清湾 says 否认",
+    "worstClass": "variant-out-of-context",
+    "worstClassLabel": "变体超出认可语境（需重新听审）",
+    "charDiffs": [
+      {
+        "span": "清湾",
+        "index": 1,
+        "char": "湾",
+        "before": "wan1",
+        "after": "wan1a",
+        "kind": "marker",
+        "beforeRuleId": "base-token-2-清湾",
+        "afterRuleId": "candidate-rev2-north-station-2-清湾",
+        "knownGroupContext": "east/station"
+      }
+    ],
+    "triggeredRuleIds": [
+      "base-token-2-清湾",
+      "candidate-rev2-north-station-2-清湾"
+    ],
+    "endpointLanes": {
+      "tv": "alternative",
+      "review": "blocked"
+    }
+  },
+  {
+    "id": "lead|@north|place=清湾|quoteTone=否认",
+    "shapeName": "lead",
+    "text": "station 清湾 says 否认",
+    "worstClass": "variant-out-of-context",
+    "worstClassLabel": "变体超出认可语境（需重新听审）",
+    "charDiffs": [
+      {
+        "span": "清湾",
+        "index": 1,
+        "char": "湾",
+        "before": "wan1",
+        "after": "wan1a",
+        "kind": "marker",
+        "beforeRuleId": "base-token-2-清湾",
+        "afterRuleId": "candidate-rev2-north-station-2-清湾",
+        "knownGroupContext": "east/station"
+      }
+    ],
+    "triggeredRuleIds": [
+      "base-token-2-清湾",
+      "candidate-rev2-north-station-2-清湾"
+    ],
+    "endpointLanes": {
+      "tv": "alternative",
+      "review": "blocked"
+    }
+  },
+  {
+    "id": "lead|@east|place=清湾|quoteTone=确认",
+    "shapeName": "lead",
+    "text": "station 清湾 says 确认",
+    "worstClass": "variant-out-of-context",
+    "worstClassLabel": "变体超出认可语境（需重新听审）",
+    "charDiffs": [
+      {
+        "span": "清湾",
+        "index": 1,
+        "char": "湾",
+        "before": "wan1",
+        "after": "wan1a",
+        "kind": "marker",
+        "beforeRuleId": "base-token-2-清湾",
+        "afterRuleId": "candidate-rev2-north-station-2-清湾",
+        "knownGroupContext": "east/station"
+      }
+    ],
+    "triggeredRuleIds": [
+      "base-token-2-清湾",
+      "candidate-rev2-north-station-2-清湾"
+    ],
+    "endpointLanes": {
+      "tv": "alternative",
+      "review": "blocked"
+    }
+  },
+  {
+    "id": "lead|@north|place=清湾|quoteTone=确认",
+    "shapeName": "lead",
+    "text": "station 清湾 says 确认",
+    "worstClass": "variant-out-of-context",
+    "worstClassLabel": "变体超出认可语境（需重新听审）",
+    "charDiffs": [
+      {
+        "span": "清湾",
+        "index": 1,
+        "char": "湾",
+        "before": "wan1",
+        "after": "wan1a",
+        "kind": "marker",
+        "beforeRuleId": "base-token-2-清湾",
+        "afterRuleId": "candidate-rev2-north-station-2-清湾",
+        "knownGroupContext": "east/station"
+      }
+    ],
+    "triggeredRuleIds": [
+      "base-token-2-清湾",
+      "candidate-rev2-north-station-2-清湾"
+    ],
+    "endpointLanes": {
+      "tv": "alternative",
+      "review": "blocked"
+    }
+  },
+  {
+    "id": "close|@east|place=清湾",
+    "shapeName": "close",
+    "text": "「不是」 ␣PAUSE␣ 清湾",
+    "worstClass": "variant-out-of-context",
+    "worstClassLabel": "变体超出认可语境（需重新听审）",
+    "charDiffs": [
+      {
+        "span": "清湾",
+        "index": 1,
+        "char": "湾",
+        "before": "wan1",
+        "after": "wan1a",
+        "kind": "marker",
+        "beforeRuleId": "base-token-2-清湾",
+        "afterRuleId": "candidate-rev2-north-station-2-清湾",
+        "knownGroupContext": "east/station"
+      }
+    ],
+    "triggeredRuleIds": [
+      "base-token-2-清湾",
+      "candidate-rev2-north-station-2-清湾"
+    ],
+    "endpointLanes": {
+      "tv": "verified",
+      "review": "blocked"
+    }
+  },
+  {
+    "id": "quote:quote-nested-fixture",
+    "shapeName": "nested-quote",
+    "text": "青湾",
+    "worstClass": "audible-change",
+    "worstClassLabel": "可听读音差异（需重新听审）",
+    "charDiffs": [
+      {
+        "span": "青湾",
+        "index": 0,
+        "char": "青",
+        "before": "qing1",
+        "after": "qing2",
+        "kind": "audible",
+        "beforeRuleId": "base-token-1-青湾",
+        "afterRuleId": "candidate-rev2-east-quote-1-青_湾"
+      }
+    ],
+    "triggeredRuleIds": [
+      "base-token-1-青湾",
+      "candidate-rev2-east-quote-1-青_湾"
+    ],
+    "endpointLanes": {
+      "tv": "audition",
+      "review": "blocked"
+    }
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "tv": [
+    {
+      "id": "lead|@east|place=青湾|quoteTone=否认",
+      "lane": "verified",
+      "phoneLine": "qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": "APR-003",
+      "auditPending": false
+    },
+    {
+      "id": "lead|@north|place=青湾|quoteTone=否认",
+      "lane": "deliver",
+      "phoneLine": "qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": null,
+      "auditPending": false
+    },
+    {
+      "id": "lead|@east|place=青湾|quoteTone=确认",
+      "lane": "verified",
+      "phoneLine": "qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": "APR-FIXTURE-001",
+      "auditPending": false
+    },
+    {
+      "id": "lead|@north|place=青湾|quoteTone=确认",
+      "lane": "deliver",
+      "phoneLine": "qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": null,
+      "auditPending": false
+    },
+    {
+      "id": "lead|@east|place=清湾|quoteTone=否认",
+      "lane": "alternative",
+      "phoneLine": "qing2 wan1",
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "approvalId": null,
+      "auditPending": true
+    },
+    {
+      "id": "lead|@north|place=清湾|quoteTone=否认",
+      "lane": "alternative",
+      "phoneLine": "qing2 wan1",
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "approvalId": null,
+      "auditPending": true
+    },
+    {
+      "id": "lead|@east|place=清湾|quoteTone=确认",
+      "lane": "alternative",
+      "phoneLine": "qing2 wan1",
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "approvalId": null,
+      "auditPending": true
+    },
+    {
+      "id": "lead|@north|place=清湾|quoteTone=确认",
+      "lane": "alternative",
+      "phoneLine": "qing2 wan1",
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "approvalId": null,
+      "auditPending": true
+    },
+    {
+      "id": "close|@east|place=青湾",
+      "lane": "deliver",
+      "phoneLine": "bu2 shi4 PAUSE qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": null,
+      "auditPending": false
+    },
+    {
+      "id": "close|@east|place=清湾",
+      "lane": "verified",
+      "phoneLine": "bu2 shi4 PAUSE qing2 wan1",
+      "changeBucket": "reaudit",
+      "worstClass": "variant-out-of-context",
+      "approvalId": "APR-002",
+      "auditPending": false
+    }
+  ],
+  "review": [
+    {
+      "id": "lead|@east|place=青湾|quoteTone=否认",
+      "lane": "verified",
+      "phoneLine": "qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": "APR-003",
+      "auditPending": false
+    },
+    {
+      "id": "lead|@north|place=青湾|quoteTone=否认",
+      "lane": "deliver",
+      "phoneLine": "qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": null,
+      "auditPending": false
+    },
+    {
+      "id": "lead|@east|place=青湾|quoteTone=确认",
+      "lane": "verified",
+      "phoneLine": "qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": "APR-FIXTURE-001",
+      "auditPending": false
+    },
+    {
+      "id": "lead|@north|place=青湾|quoteTone=确认",
+      "lane": "deliver",
+      "phoneLine": "qing1 wan1",
+      "changeBucket": "none",
+      "worstClass": "unchanged",
+      "approvalId": null,
+      "auditPending": false
+    }
+  ]
+}

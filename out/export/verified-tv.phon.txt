@@ -1,0 +1,3 @@
+APR-FIXTURE-001	lead|@east|place=青湾|quoteTone=确认	[valid-exact]	qing1 wan1
+APR-002	close|@east|place=清湾	[superseded-by-new-rule]	bu2 shi4 PAUSE qing2 wan1
+APR-003	lead|@east|place=青湾|quoteTone=否认	[valid-approved-variant]	qing1 wan1

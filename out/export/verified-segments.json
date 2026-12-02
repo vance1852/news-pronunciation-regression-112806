@@ -1,0 +1,77 @@
+[
+  {
+    "approvalId": "APR-FIXTURE-001",
+    "source": "fixtures/scenario.json#approved",
+    "key": "lead|@east|place=青湾|quoteTone=确认",
+    "endpoint": "tv",
+    "approvalStatus": "valid-exact",
+    "checkedPhones": [
+      "qing1",
+      "wan1"
+    ],
+    "exported": true,
+    "lane": "verified",
+    "phoneLine": "qing1 wan1",
+    "note": "rev2 默认编译的选定读音与核准读音逐音一致，核准继续有效，可导出。"
+  },
+  {
+    "approvalId": "APR-FIXTURE-001",
+    "source": "fixtures/scenario.json#approved",
+    "key": "lead|@east|place=青湾|quoteTone=确认",
+    "endpoint": "review",
+    "approvalStatus": "valid-exact",
+    "checkedPhones": [
+      "qing1",
+      "wan1"
+    ],
+    "exported": true,
+    "lane": "verified",
+    "phoneLine": "qing1 wan1",
+    "note": "rev2 默认编译的选定读音与核准读音逐音一致，核准继续有效，可导出。"
+  },
+  {
+    "approvalId": "APR-002",
+    "source": "desk-ledger-drill",
+    "key": "close|@east|place=清湾",
+    "endpoint": "tv",
+    "approvalStatus": "superseded-by-new-rule",
+    "checkedPhones": [
+      "qing2",
+      "wan1"
+    ],
+    "exported": true,
+    "lane": "verified",
+    "phoneLine": "bu2 shi4 PAUSE qing2 wan1",
+    "note": "核准读音 qing2 wan1 仍是适用候选（base-token-2-清湾），但 rev2 优先级更高的规则把默认产物改为 qing2 wan1a；旧核准不覆盖新读音，需重新听审。"
+  },
+  {
+    "approvalId": "APR-003",
+    "source": "desk-ledger-variant",
+    "key": "lead|@east|place=青湾|quoteTone=否认",
+    "endpoint": "tv",
+    "approvalStatus": "valid-approved-variant",
+    "checkedPhones": [
+      "qing1",
+      "wan1a"
+    ],
+    "exported": true,
+    "lane": "verified",
+    "phoneLine": "qing1 wan1",
+    "note": "核准读音 qing1 wan1a 属于栏目认可同音变体（equiv-1），当前选定为 qing1 wan1；按核准语境与读音导出，端侧走认可等价替换。"
+  },
+  {
+    "approvalId": "APR-003",
+    "source": "desk-ledger-variant",
+    "key": "lead|@east|place=青湾|quoteTone=否认",
+    "endpoint": "review",
+    "approvalStatus": "valid-approved-variant",
+    "checkedPhones": [
+      "qing1",
+      "wan1a"
+    ],
+    "exported": true,
+    "lane": "verified",
+    "phoneLine": "qing1 wan1",
+    "note": "核准读音 qing1 wan1a 属于栏目认可同音变体（equiv-1），当前选定为 qing1 wan1；按核准语境与读音导出，端侧走认可等价替换。"
+  }
+]

@@ -1,0 +1,358 @@
+{
+  "rev1Rules": [
+    {
+      "id": "base-token-1-青湾",
+      "origin": "scenario.tokens",
+      "revision": 1,
+      "site": "east",
+      "speaker": null,
+      "language": null,
+      "boundary": "any",
+      "form": "青湾",
+      "tokens": [
+        "青湾"
+      ],
+      "chars": [
+        "青",
+        "湾"
+      ],
+      "phones": [
+        "qing1",
+        "wan1"
+      ],
+      "meaningId": "word:east:青湾",
+      "note": null,
+      "lengthMismatch": false
+    },
+    {
+      "id": "base-token-2-清湾",
+      "origin": "scenario.tokens",
+      "revision": 1,
+      "site": "north",
+      "speaker": null,
+      "language": null,
+      "boundary": "any",
+      "form": "清湾",
+      "tokens": [
+        "清湾"
+      ],
+      "chars": [
+        "清",
+        "湾"
+      ],
+      "phones": [
+        "qing2",
+        "wan1"
+      ],
+      "meaningId": "word:north:清湾",
+      "note": null,
+      "lengthMismatch": false
+    },
+    {
+      "id": "base-token-3-不是",
+      "origin": "scenario.tokens",
+      "revision": 1,
+      "site": "public",
+      "speaker": null,
+      "language": null,
+      "boundary": "any",
+      "form": "不是",
+      "tokens": [
+        "不是"
+      ],
+      "chars": [
+        "不",
+        "是"
+      ],
+      "phones": [
+        "bu2",
+        "shi4"
+      ],
+      "meaningId": "word:public:不是",
+      "note": null,
+      "lengthMismatch": false
+    }
+  ],
+  "rev2Rules": [
+    {
+      "id": "base-token-1-青湾",
+      "origin": "scenario.tokens",
+      "revision": 1,
+      "site": "east",
+      "speaker": null,
+      "language": null,
+      "boundary": "any",
+      "form": "青湾",
+      "tokens": [
+        "青湾"
+      ],
+      "chars": [
+        "青",
+        "湾"
+      ],
+      "phones": [
+        "qing1",
+        "wan1"
+      ],
+      "meaningId": "word:east:青湾",
+      "note": null,
+      "lengthMismatch": false
+    },
+    {
+      "id": "base-token-2-清湾",
+      "origin": "scenario.tokens",
+      "revision": 1,
+      "site": "north",
+      "speaker": null,
+      "language": null,
+      "boundary": "any",
+      "form": "清湾",
+      "tokens": [
+        "清湾"
+      ],
+      "chars": [
+        "清",
+        "湾"
+      ],
+      "phones": [
+        "qing2",
+        "wan1"
+      ],
+      "meaningId": "word:north:清湾",
+      "note": null,
+      "lengthMismatch": false
+    },
+    {
+      "id": "base-token-3-不是",
+      "origin": "scenario.tokens",
+      "revision": 1,
+      "site": "public",
+      "speaker": null,
+      "language": null,
+      "boundary": "any",
+      "form": "不是",
+      "tokens": [
+        "不是"
+      ],
+      "chars": [
+        "不",
+        "是"
+      ],
+      "phones": [
+        "bu2",
+        "shi4"
+      ],
+      "meaningId": "word:public:不是",
+      "note": null,
+      "lengthMismatch": false
+    },
+    {
+      "id": "candidate-rev2-east-quote-1-青_湾",
+      "origin": "scenario.candidateChanges",
+      "revision": 2,
+      "site": "east",
+      "speaker": null,
+      "language": null,
+      "boundary": "quote",
+      "form": "青 湾",
+      "tokens": [
+        "青",
+        "湾"
+      ],
+      "chars": [
+        "青",
+        "湾"
+      ],
+      "phones": [
+        "qing2",
+        "wan1"
+      ],
+      "meaningId": "word:east:青湾",
+      "note": null,
+      "lengthMismatch": false
+    },
+    {
+      "id": "candidate-rev2-north-station-2-清湾",
+      "origin": "scenario.candidateChanges",
+      "revision": 2,
+      "site": "north",
+      "speaker": null,
+      "language": null,
+      "boundary": "station",
+      "form": "清湾",
+      "tokens": [
+        "清湾"
+      ],
+      "chars": [
+        "清",
+        "湾"
+      ],
+      "phones": [
+        "qing2",
+        "wan1a"
+      ],
+      "meaningId": "word:north:清湾",
+      "note": null,
+      "lengthMismatch": false
+    }
+  ],
+  "candidateRules": [
+    {
+      "id": "candidate-rev2-east-quote-1-青_湾",
+      "origin": "scenario.candidateChanges",
+      "revision": 2,
+      "site": "east",
+      "speaker": null,
+      "language": null,
+      "boundary": "quote",
+      "form": "青 湾",
+      "tokens": [
+        "青",
+        "湾"
+      ],
+      "chars": [
+        "青",
+        "湾"
+      ],
+      "phones": [
+        "qing2",
+        "wan1"
+      ],
+      "meaningId": "word:east:青湾",
+      "note": null,
+      "lengthMismatch": false
+    },
+    {
+      "id": "candidate-rev2-north-station-2-清湾",
+      "origin": "scenario.candidateChanges",
+      "revision": 2,
+      "site": "north",
+      "speaker": null,
+      "language": null,
+      "boundary": "station",
+      "form": "清湾",
+      "tokens": [
+        "清湾"
+      ],
+      "chars": [
+        "清",
+        "湾"
+      ],
+      "phones": [
+        "qing2",
+        "wan1a"
+      ],
+      "meaningId": "word:north:清湾",
+      "note": null,
+      "lengthMismatch": false
+    }
+  ],
+  "equivalenceGroups": [
+    {
+      "id": "equiv-1",
+      "context": "east/station",
+      "site": "east",
+      "boundary": "station",
+      "phones": [
+        "wan1",
+        "wan1a"
+      ],
+      "meaning": "same-broadcast-meaning",
+      "source": "scenario.approvedVariants"
+    }
+  ],
+  "mustDistinguish": [
+    {
+      "id": "distinguish-1",
+      "forms": [
+        "青湾",
+        "清湾"
+      ]
+    }
+  ],
+  "endpoints": {
+    "tv": {
+      "phones": [
+        "qing1",
+        "qing2",
+        "wan1",
+        "bu2",
+        "shi4"
+      ],
+      "pause": true
+    },
+    "review": {
+      "phones": [
+        "qing1",
+        "wan1",
+        "bu2",
+        "shi4"
+      ],
+      "pause": false,
+      "substitutions": [
+        [
+          "qing2",
+          "qing1"
+        ]
+      ]
+    }
+  },
+  "quoteStructures": [
+    {
+      "id": "quote-nested-fixture",
+      "source": "scenario.nestedQuote",
+      "speakerSite": "north",
+      "speaker": "N1",
+      "quotedSite": "east",
+      "language": null,
+      "tokens": [
+        "青",
+        "湾"
+      ],
+      "depth": 1,
+      "dslLine": 3
+    }
+  ],
+  "crossChecks": [
+    {
+      "line": 1,
+      "form": "青湾",
+      "status": "consistent",
+      "dslPhones": [
+        "qing1",
+        "wan1"
+      ],
+      "tablePhones": [
+        "qing1",
+        "wan1"
+      ]
+    },
+    {
+      "line": 2,
+      "form": "清湾",
+      "status": "consistent",
+      "dslPhones": [
+        "qing2",
+        "wan1"
+      ],
+      "tablePhones": [
+        "qing2",
+        "wan1"
+      ]
+    }
+  ],
+  "slotCandidates": {
+    "site": [
+      "east",
+      "north"
+    ],
+    "place": [
+      "青湾",
+      "清湾"
+    ],
+    "quoteTone": [
+      "否认",
+      "确认"
+    ]
+  }
+}
